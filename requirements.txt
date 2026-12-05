@@ -1,0 +1,7 @@
+﻿pyautogui
+pytesseract
+gspread
+google-auth
+pillow
+opencv-python
+numpy
