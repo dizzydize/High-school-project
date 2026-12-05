@@ -1,0 +1,22 @@
+# Secrets - never commit these
+credentials.json
+service_account.json
+service-account*.json
+.env
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Screenshots and debug images
+*.png
+debug_images/
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
